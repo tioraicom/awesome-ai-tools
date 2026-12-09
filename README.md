@@ -58,6 +58,7 @@ The five most recent changes. Older ones move to [CHANGELOG.md](CHANGELOG.md).
 
 General-purpose chat assistants and answer engines.
 
+- **[Character Agent](https://characteragent.ai/)** — Helps interactive fiction writers create characters and lorebooks by voice or text, then play through scenes. `Freemium` `iOS`
 - **[ChatGPT](https://chatgpt.com/)** — OpenAI's assistant for conversation, analysis, and file work, with web search and custom GPTs. `Freemium` `Web` `iOS` `Android` `API` · [alternatives](https://tiorai.com/alternatives/chatgpt-alternatives/)
 - **[Claude](https://claude.ai/)** — Anthropic's assistant, aimed at long documents, careful reasoning, and code. `Freemium` `Web` `iOS` `Android` `API` · [vs ChatGPT](https://tiorai.com/compare/claude-vs-chatgpt/)
 - **[DeepSeek](https://www.deepseek.com/)** — Chat assistant backed by openly licensed reasoning models, notable for low API pricing. `Freemium` `Web` `API`
