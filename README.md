@@ -139,6 +139,7 @@ Meetings, notes, scheduling, and everyday desktop work.
 Generating, editing, and cleaning up still images.
 
 - **[Adobe Firefly](https://firefly.adobe.com/)** — Image and video generation trained on licensed stock, wired into Creative Cloud. `Freemium` `Web`
+- **[Banana Pro AI](https://bananaproai.app/ai-image-humanizer)** — Browser-based photo restoration and editing suite for humanizing AI portraits, removing artifacts, colorizing, and uncropping. `Freemium` `Web`
 - **[Civitai](https://civitai.com/)** — Community hub for open image models, LoRAs, and the prompts behind them. `Freemium` `Web`
 - **[Clipdrop](https://clipdrop.co/)** — Background removal, upscaling, relighting, and cleanup, each as its own one-job tool. `Freemium` `Web` `API`
 - **[Ideogram](https://ideogram.ai/)** — Image generator that handles legible text in posters, logos, and mockups. `Freemium` `Web` `iOS` `Android`
