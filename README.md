@@ -88,7 +88,7 @@ Editors, agents, and review tools that write or read code.
 *More: [AI coding and development tools on TiorAI](https://tiorai.com/tool-category/coding-development/)*
 
 ## AI writing
-
+* [AwkwardReply AI](https://awkwardreply.io) — Drafts polite, professional, or boundary-setting replies to difficult workplace, client, and personal texts, plus 41 copy-ready scenario guides. Free Web
 Drafting, editing, translation, and proofreading.
 
 - **[Copy.ai](https://www.copy.ai/)** — Templates and workflows for marketing copy, aimed at teams producing at volume. `Freemium` `Web`
