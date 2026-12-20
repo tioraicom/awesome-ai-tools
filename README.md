@@ -130,6 +130,7 @@ Meetings, notes, scheduling, and everyday desktop work.
 - **[Notion AI](https://www.notion.com/product/ai)** — Writing, summarising, and search across a Notion workspace and connected apps. `Paid` `Web` `Windows` `macOS` `iOS` `Android` · [alternatives](https://tiorai.com/alternatives/notion-ai-alternatives/)
 - **[Otter.ai](https://otter.ai/)** — Live meeting transcription with speaker labels, summaries, and action items. `Freemium` `Web` `iOS` `Android`
 - **[Raycast](https://www.raycast.com/)** — Keyboard launcher with a large extension ecosystem and built-in model access. `Freemium` `macOS` `Windows`
+- **[ReMynd](https://remyndai.com/)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support. `Freemium` `macOS`
 - **[Taskade](https://www.taskade.com/)** — Shared task lists, notes, and mind maps, with agents that work on them. `Freemium` `Web` `macOS` `Windows` `iOS` `Android`
 
 *More: [AI office and productivity tools on TiorAI](https://tiorai.com/tool-category/office-productivity/)*
