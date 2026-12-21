@@ -158,6 +158,7 @@ Generation, avatars, and editing.
 - **[HeyGen](https://www.heygen.com/)** — Avatar presenters, and translation that resyncs lip movement to the new language. `Freemium` `Web` `API` · [vs D-ID](https://tiorai.com/compare/d-id-vs-heygen/)
 - **[Kling](https://kling.ai/)** — Text and image to video model from Kuaishou, with camera and motion controls. `Freemium` `Web`
 - **[Luma](https://lumalabs.ai/)** — Dream Machine generates video from text or a still image, alongside 3D capture tools. `Freemium` `Web` `iOS`
+- **[Maestro by Ace Data Cloud](https://studio.acedata.cloud/maestro)** — Turns a brief and authorized reference media into a narrated, captioned draft with a revision workflow. `Paid` `Web` `API`
 - **[Runway](https://runway.com/)** — Video generation plus an editing suite: inpainting, motion brush, camera control. `Freemium` `Web` `iOS` · [alternatives](https://tiorai.com/alternatives/runway-alternatives/)
 - **[Synthesia](https://www.synthesia.io/)** — Studio-style avatars reading a script, aimed at training and internal communications. `Freemium` `Web`
 
