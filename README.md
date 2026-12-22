@@ -124,6 +124,7 @@ Literature search, paper reading, and evidence checking.
 Meetings, notes, scheduling, and everyday desktop work.
 
 - **[Bardeen](https://www.bardeen.ai/)** — Browser automations that move data between SaaS tools without writing scripts. `Freemium` `Browser Extension` `Web`
+- **[Dutify Hub](https://hub.dutify.ai/)** — Records meetings from a desktop or phone app with no bot, writes summaries and action items, and can keep everything on the device. `Freemium` `iOS` `Android`
 - **[Fireflies.ai](https://fireflies.ai/)** — Joins calls, transcribes them, and makes the archive searchable across a team. `Freemium` `Web`
 - **[Krisp](https://krisp.ai/)** — Strips background noise and echo from calls on-device, and takes meeting notes. `Freemium` `Windows` `macOS`
 - **[Motion](https://www.usemotion.com/)** — Rebuilds your calendar automatically as tasks slip and meetings move. `Paid` `Free Trial` `Web` `iOS` `Android`
