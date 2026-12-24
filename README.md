@@ -67,6 +67,7 @@ General-purpose chat assistants and answer engines.
 - **[Mistral AI](https://mistral.ai/)** — European lab behind the Le Chat assistant and a family of open-weight models. `Freemium` `Web` `API`
 - **[Perplexity](https://www.perplexity.ai/)** — Answer engine that searches the web and cites its sources inline. `Freemium` `Web` `iOS` `Android` · [vs ChatGPT](https://tiorai.com/compare/chatgpt-vs-perplexity-ai/)
 - **[Poe](https://poe.com/)** — One interface for models from several labs, plus bots built by other users. `Freemium` `Web` `iOS` `Android`
+- **[Seb AI](https://sebaioffical.lovable.app)** — Free AI chat with no sign-up from Seb AI Inc; free S1 Mini, S1, S1 Pro, S2, Coder and S3 models, premium S4/S4.1, [API](https://sebaioffical.lovable.app/api/sebaiapi) with tools and reasoning. `Freemium` `Web` `API`
 
 *More: [AI chatbots and assistants on TiorAI](https://tiorai.com/tool-category/chatbots-virtual-companions/)*
 
